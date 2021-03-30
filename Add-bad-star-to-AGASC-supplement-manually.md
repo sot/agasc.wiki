@@ -95,5 +95,8 @@ The number in the list below is the `source` identifier value in the table
 6. Bad star 798234344: Too bright in 47391 and 58063
 7. Bad star 111028544: Not tracked at all in obsid 22500 not acquired in obsid 18609
 8. Bad star 33690776: Not tracked at all in 4 ERs
-9. Bad star added semi-autonomously by AGASC estimated magnitude processing.
+9. Bad star added based on automated magnitude processing. Magnitude is a lower bound, set to MAXMAG.
 10. Bad star added manually due to high-proper motion giving bad position.
+11. Bad star added based on automated magnitude processing. Magnitude is an upper bound.
+12. Bad star added based on automated magnitude processing. Magnitude set manually.
+
