@@ -13,9 +13,13 @@ star_obs_catalogs.load()
 output_dir = Path('/proj/sot/ska/data/agasc/rc')
 report_dir = Path('/proj/sot/ska/data/agasc/rc/supplement_reports/weekly/2021:116')
 
-with open('/proj/sot/ska/www/ASPECT/agasc/supplement_reports/weekly/latest/old/report_data_2021:116.pkl', 'rb') as fh:
+with open(report_dir / 'report_data_2021:116.pkl', 'rb') as fh:
     report_data = pickle.load(fh)
-    report_data['args']['sections'] += [{'id': 'previous_fails', 'title': 'Previous Failures', 'stars': [s['agasc_id'] for s in report_data['args']['fails']]}]
+    report_data['args']['sections'] += [{
+        'id': 'previous_fails',
+        'title': 'Previous Failures',
+        'stars': [s['agasc_id'] for s in report_data['args']['fails']]
+    }]
     report_data['args']['fails'] = []
 
 report = msr.MagEstimateReport(
