@@ -86,6 +86,7 @@ add the new bad star.
 
 The number in the list below is the `source` identifier value in the table
 
+0. Identifier used in error for two stars that should have been 9.
 1. [starcheck bad star list](https://github.com/sot/starcheck/blob/master/starcheck/data/agasc.bad)
 2. GAIA high proper motion file `$SKA/analysis/gaia/agasc_gaia_xmatch_PM_gt_50mas.fits.gz`.
    See: [GAIA guide star crossmatch.ipynb](https://nbviewer.jupyter.org/url/cxc.cfa.harvard.edu/mta/ASPECT/ipynb/star_selection/gaia/GAIA%20guide%20star%20crossmatch.ipynb)
