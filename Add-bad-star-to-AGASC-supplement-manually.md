@@ -101,4 +101,4 @@ The number in the list below is the `source` identifier value in the table
 11. Bad star added based on automated magnitude processing. Magnitude is an upper bound.
 12. Bad star added based on automated magnitude processing. Magnitude set manually.
 13. Bad star added based on automated magnitude processing.  Star shows variability not captured in VAR.
-
+14. Bad star status and magnitude update added for star manually based on acquisition history.
