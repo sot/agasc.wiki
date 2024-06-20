@@ -27,3 +27,4 @@ The number in the list below is the `source` identifier value in the table
 12. Bad star added based on automated magnitude processing. Magnitude set manually.
 13. Bad star added based on automated magnitude processing.  Star shows variability not captured in VAR.
 14. Bad star status and magnitude update added for star manually based on acquisition history.
+15. Duplicate of another star in the AGASC. Action taken for this code depends on the situation.
