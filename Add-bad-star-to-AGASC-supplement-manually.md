@@ -29,3 +29,4 @@ The number in the list below is the `source` identifier value in the table
 14. Bad star status and magnitude update added for star manually based on acquisition history.
 15. Duplicate of another star in the AGASC. Action taken for this code depends on the situation.
 16. Bad star added due to no color and associated mag uncertainty (ref. SS&AWG 2024x09x11)
+17. Bad star added due to position within 60 ACA pixels of a bright (vmag < 2) star (ref. SS&AWG 2024x12x18)
